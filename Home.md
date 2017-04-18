@@ -12,7 +12,7 @@ Currently application packagers spend many hours on designing a user interface f
   
 At the endpoint level, if the Marimba Interactive Console is enabled within the package, upon the execution of the packaged channel, the user (if anyone logged in) will be prompted with the prompt for approval to proceed with the installation. User can chose to proceed with the installation or postpone deferring the installation to a later time.
 
-                                                    PROCEED/POSTPONE PROMPT
+                                        PROCEED/POSTPONE PROMPT
 
 If user decides to postpone the installation, they will be presented with below dialog box to choose to be reminded back for the installation. Currently users have the ability to postpone the installation to a maximum of 8 hours in addition to the total number of times they can postpone. The snooze counter decrements every time the user hits snooze after choosing the delay timer. 
 
